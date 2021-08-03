@@ -8,14 +8,14 @@ Chad Dombrova<br>
 Mark Streatfield<br>
 David Lai<br>
 Paul Molodowitch<br>
+github.com/nerdvegas<br>
 Joseph Yu<br>
 Stephen Mackenzie<br>
-github.com/nerdvegas<br>
 lambdaclan<br>
 Blazej Floch<br>
 Will Pittman<br>
-Brendan Abel<br>
 Jean-Christophe Morin<br>
+Brendan Abel<br>
 Morné Chamberlain<br>
 Benjamin Sergeant<br>
 Sebastian Kral<br>
@@ -33,6 +33,8 @@ Adrian Krupa<br>
 Sylvain Maziere<br>
 Thomas Mansencal<br>
 Murali Anagani<br>
+davidlatwe.lai<br>
+Felix David<br>
 Grégory Starck<br>
 Marcus Ottosson<br>
 Renaud Lessard Larouche<br>
@@ -44,6 +46,7 @@ Aleksei Rusev<br>
 Alexandra Lefeve<br>
 Alexy Long<br>
 Andrew Nicholas<br>
+Anthony Guiot<br>
 Ben Dickson<br>
 Changlong.Zang<br>
 Douglas Lassance<br>
