@@ -34,6 +34,7 @@ Sylvain Maziere<br>
 Thomas Mansencal<br>
 Murali Anagani<br>
 davidlatwe.lai<br>
+Dan Hutchinson<br>
 Felix David<br>
 Grégory Starck<br>
 Marcus Ottosson<br>
@@ -57,6 +58,7 @@ Jasper van Nieuwenhuizen<br>
 Joe Higham<br>
 Josh<br>
 Lars van der Bijl<br>
+Luc Touraille<br>
 Lucille Caillaud<br>
 Robert Minsk<br>
 Sebastian Elsner<br>
